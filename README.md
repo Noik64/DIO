@@ -33,7 +33,6 @@ Spraying:
 ```bash
 medusa -h 192.168.56.102 -U smb_users.txt -P senhas_spray.txt -M smbnt -t 2 -T 50
 ```
-```
 ## Arquivos importantes
 [users.txt](https://github.com/user-attachments/files/36063396/users.txt)
 
