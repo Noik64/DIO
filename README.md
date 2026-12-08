@@ -10,7 +10,7 @@ Simulação de ataques de força bruta em FTP, formulário web (DVWA) e SMB (pas
 ## Cenário 1 — Força bruta em FTP
 
 ```bash
-medusa -h 192.168.56.103 -U users.txt -P passwords.txt -M ftp
+medusa -h 192.168.56.103 -U users.txt -P passwords.txt -M ftp -t 6
 ```
 ## Cenário 2 — Formulário web (DVWA)
 
