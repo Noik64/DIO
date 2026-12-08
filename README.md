@@ -33,3 +33,16 @@ Spraying:
 chmod +x scripts/smb_spray.sh
 ./scripts/smb_spray.sh 192.168.56.103 wordlists/users_enumerados.txt
 ```
+## Arquivos importantes
+[users.txt](https://github.com/user-attachments/files/36063396/users.txt)
+msfadmin
+admin
+user
+root
+service
+[passwords.txt](https://github.com/user-attachments/files/36063408/passwords.txt)
+msfadmin
+123456
+password
+admin
+toor
