@@ -2,25 +2,6 @@
 
 Simulação de ataques de força bruta em FTP, formulário web (DVWA) e SMB (password spraying), usando Kali Linux + Medusa contra Metasploitable 2, em ambiente de rede isolada.
 
-> ⚠️ Laboratório isolado, apenas para fins educacionais. Nunca execute esses testes contra sistemas sem autorização explícita.
-
-## Estrutura
-
-```
-.
-├── README.md
-├── wordlists/
-│   ├── users.txt
-│   └── passwords.txt
-├── scripts/
-│   └── smb_spray.sh
-└── images/
-    ├── topologia.png
-    ├── ftp-resultado.png
-    ├── dvwa-resultado.png
-    └── smb-resultado.png
-```
-
 ## Ambiente
 
 - Kali Linux (atacante) e Metasploitable 2 (alvo) em VirtualBox, rede interna (host-only).
